@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Barlow Condensed", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-brand-red: #D12525;
+  --color-brand-red-dark: #B01C1C;
+  --color-brand-amber: #F58220;
+  --color-brand-gold: #FFB936;
+  --color-brand-charcoal: #161618;
+  --color-brand-surface: #F7F5F2;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  button:not(:disabled),
+  a[href] {
+    cursor: pointer;
+  }
+}
+
+@keyframes fk-marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-fk-marquee {
+  display: flex;
+  width: max-content;
+  animation: fk-marquee 30s linear infinite;
+}
+
+.animate-fk-marquee:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-fk-marquee {
+    animation: none;
+  }
+}

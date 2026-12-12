@@ -1,0 +1,6 @@
+{
+  "name": "FoodKing",
+  "description": "Freshly prepared gourmet fast food, artisan pizza, crispy fried chicken, and family combos delivered to your door.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
